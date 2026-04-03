@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Giri Munan Anak Henry Gasah 👋
 
-<!--
-**tinsowwwberasap-dotcom/tinsowwwberasap-dotcom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🎓 About Me
+- Student at UTM
+- Course: Electronics Engineering (SEELH)
+- Currently learning: Software Engineering
 
-Here are some ideas to get you started:
+## 💻 Skills
+- Python (Beginner)
+- Git & GitHub
+- Linux basics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Current Project
+- IoT Project 
+
+## 📫 Contact
+- GitHub: https://github.com/tinsowwwberasap-dotcom
+
+## ⚡ Fun Fact
+I am learning how to build real-world IoT systems!
